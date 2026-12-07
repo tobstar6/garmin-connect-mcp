@@ -6,6 +6,10 @@ A hosted MCP (Model Context Protocol) server for Garmin Connect™. Connect your
 
 [Website](https://icusync.icu/garmin-connect) · [Sign up](https://icusync.icu/signup) · [All tools](https://icusync.icu/garmin-connect#read-tools) · [Support](https://icusync.icu/support)
 
+[![IcuSync for Intervals.icu MCP connector on Glama](https://glama.ai/mcp/connectors/icu.icusync/intervals-icu/badges/score.svg)](https://glama.ai/mcp/connectors/icu.icusync/intervals-icu)
+
+Glama checks IcuSync through the Intervals.icu connector, which runs on the same server and sign-in. The Garmin listing shows unhealthy only because its health check needs a linked Garmin account.
+
 > This repository holds documentation only. IcuSync is a hosted service; the server code is not open source.
 
 ## Why IcuSync instead of a self-hosted Garmin MCP server?
